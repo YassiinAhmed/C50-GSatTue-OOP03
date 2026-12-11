@@ -72,10 +72,13 @@ namespace Session08Task
         }
         public DeliveryAddress Destination { get; set; }
 
+        #region 3 Override EstimatedCost
         public virtual decimal EstimatedCost
         {
             get { return DeliveryFee + ((decimal)Weight * 5); }
         }
+
+        #endregion
 
 
 
@@ -111,6 +114,7 @@ namespace Session08Task
         }
 
 
+        #region 4 Override PrintShipment()
         public virtual void PrintShipment()
         {
             Console.WriteLine("Tracking Code: " + TrackingCode);
@@ -120,6 +124,10 @@ namespace Session08Task
             Console.WriteLine("Destination: " + Destination.GetFullAddress());
             Console.WriteLine("Estimated Cost: " + EstimatedCost);
         }
+
+
+        #endregion
+
 
         #region Method Overloading — add two versions of the weight-update method:
         //1. Updates the shipment weight.
