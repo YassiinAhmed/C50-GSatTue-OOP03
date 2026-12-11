@@ -96,20 +96,50 @@ namespace Session08Task
             return false;
         }
 
-        public void PrintAllShipments()
+        #region 6 Update DeliveryCenter
+        //Modify PrintAllShipments() to loop through the array and simply call shipment.PrintShipment();
+        //— no manual
+        //type-checking.That single call resolving to a different method per object is dynamic binding
+        public void PrintAllShipment()
         {
-            if (shipments == null) { return; }
-            for (int i = 0; i < shipments.Length; i++)
+           if(shipments == null)
             {
-                if (shipments[i] != null)
+                return;
+            }
+            Console.WriteLine("=======================================");
+            Console.WriteLine($"Delivery Center : {CenterName}");
+            Console.WriteLine("=======================================");
+            foreach (Shipment s in shipments)
+            {
+                if(s != null)
                 {
-                    Console.WriteLine($"==== {shipments[i].GetType().Name}====");
-                    shipments[i].PrintShipment();
-                    Console.WriteLine();
-                    Console.WriteLine("----------------------------");
-                }
+                s.PrintShipment();
+                Console.WriteLine("---------------------------");
+                } 
             }
         }
+
+        #endregion
+
+
+
+
+
+
+        //public void PrintAllShipments()
+        //{
+        //    if (shipments == null) { return; }
+        //    for (int i = 0; i < shipments.Length; i++)
+        //    {
+        //        if (shipments[i] != null)
+        //        {
+        //            Console.WriteLine($"==== {shipments[i].GetType().Name}====");
+        //            shipments[i].PrintShipment();
+        //            Console.WriteLine();
+        //            Console.WriteLine("----------------------------");
+        //        }
+        //    }
+        //}
     }
     #endregion
 }
