@@ -121,25 +121,7 @@ namespace Session08Task
 
         #endregion
 
-
-
-
-
-
-        //public void PrintAllShipments()
-        //{
-        //    if (shipments == null) { return; }
-        //    for (int i = 0; i < shipments.Length; i++)
-        //    {
-        //        if (shipments[i] != null)
-        //        {
-        //            Console.WriteLine($"==== {shipments[i].GetType().Name}====");
-        //            shipments[i].PrintShipment();
-        //            Console.WriteLine();
-        //            Console.WriteLine("----------------------------");
-        //        }
-        //    }
-        //}
+        
     }
     #endregion
 }
