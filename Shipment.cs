@@ -125,12 +125,12 @@ namespace Session08Task
         //1. Updates the shipment weight.
         //2. Updates the shipment weight after adding the extra packing weight.
 
-        public void UpdateShipmentWeight(double weightt)
+        public void UpdateWeight(double weightt)
         {
                 Weight = weightt;
         }
 
-        public void UpdateShipmentWeight(double weightt, double extraweight)
+        public void UpdateWeight(double weightt, double extraweight)
         {
             if (extraweight >= 0)
             Weight = weightt + extraweight;
