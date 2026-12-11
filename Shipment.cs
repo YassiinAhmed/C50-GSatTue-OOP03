@@ -70,7 +70,10 @@ namespace Session08Task
 
             }
         }
+
+        #region 5 Class Relationships
         public DeliveryAddress Destination { get; set; }
+        #endregion
 
         #region 3 Override EstimatedCost
         public virtual decimal EstimatedCost
