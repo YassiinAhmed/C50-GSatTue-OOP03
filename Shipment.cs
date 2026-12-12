@@ -92,7 +92,7 @@ namespace Session08Task
             description = "Unknown";
             weight = 1;
             deliveryFee = 50;
-            Destination = default;
+            Destination = default!;
         }
 
 

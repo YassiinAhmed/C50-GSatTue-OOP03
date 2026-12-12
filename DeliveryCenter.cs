@@ -107,14 +107,17 @@ namespace Session08Task
                 return;
             }
             Console.WriteLine("=======================================");
-            Console.WriteLine($"Delivery Center : {CenterName}");
+            Console.WriteLine($"Delivery Center");
             Console.WriteLine("=======================================");
+            Console.WriteLine();
+            Console.WriteLine($"Driver Name : {Driver}");
+            Console.WriteLine("---------------------------------------");
             foreach (Shipment s in shipments)
             {
                 if(s != null)
                 {
                 s.PrintShipment();
-                Console.WriteLine("---------------------------");
+                Console.WriteLine("-----------------------------------");
                 } 
             }
         }
